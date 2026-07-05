@@ -16,7 +16,7 @@
     Hey there! I'm BHARATH.N
   </h1>
   
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=500&color=00D9FF&center=true&vCenter=true&width=500&lines=Data+Analyst+%7C+Python+Developer;SQL+%7C+Excel+%7C+Power+BI+Specialist;Transforming+Data+Into+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=500&color=00D9FF&center=true&vCenter=true&width=500&lines=Data+Analyst+%7C+Python+Developer;SQL+%7C+Excel+%7C+Power+BI;Building+Data-Driven+Solutions;Let's+Analyze+Together!" alt="Typing SVG" />
 </div>
 
 ---
@@ -24,7 +24,7 @@
 <!-- SECTION B: ABOUT ME -->
 ## 👋 About Me
 
-I'm a passionate **Data Analyst** with expertise in transforming raw data into actionable insights. I specialize in **Python**, **SQL**, **Excel**, and **Power BI** to drive data-driven decision making. With a strong analytical mindset and technical prowess, I turn complex datasets into compelling stories.
+I'm a passionate **Data Analyst** with expertise in transforming raw data into actionable insights. I specialize in **Python**, **SQL**, **Excel**, and **Power BI** to drive data-driven decision making.
 
 ### 🎯 What I Do:
 - 📊 **Data Analysis & Visualization** - Creating interactive dashboards and reports
@@ -74,7 +74,7 @@ I'm a passionate **Data Analyst** with expertise in transforming raw data into a
 
 <div align="center">
   
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-undefined-73602841a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-undefined-73602841a?utm_source=share_via&utm_medium=profile_page)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@YourChannel)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@bharath)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/bharath)
@@ -134,8 +134,8 @@ Coming soon! Check my repositories for exciting data analysis and Python project
 
 Feel free to reach out through any of my social channels. Let's build something amazing together! 🚀
 
-### 📧 Email: [Your Email Here]
-### 🔗 Portfolio: [Your Portfolio Link]
+### 📧 Email: bharathnarayan028@gmail.com
+### 🔗 Portfolio: https://github.com/Bharathgit17
 
 ---
 
